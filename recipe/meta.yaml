@@ -3,7 +3,7 @@
 
 package:
   name: r-log4r
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9a9842da442bd6cf4df7ce1e8339d97c25bccd9c548beb917c4016d548daf5e8
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
